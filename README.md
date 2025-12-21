@@ -6,7 +6,7 @@
 
 #  About Me
 
-I am an Electrical Engineering student (graduating in 2025) with a strong focus on **Control Systems, Automation and Robotics**. My academic and technical experience is centered on **Modeling, Simulation and Control of a Quadruped Robot** using  **MATLAB/Simulink and Simscape Multibody**. **[IEEE article:] (https://ieeexplore.ieee.org/document/11249569)**. doi: 10.1109/SBR/WRE66973.2025.11249569.
+I am an Electrical Engineering student (graduating in 2025) with a strong focus on **Control Systems, Automation and Robotics**. My academic and technical experience is centered on **Modeling, Simulation and Control of a Quadruped Robot** using  **MATLAB/Simulink and Simscape Multibody**. **[IEEE article:](https://ieeexplore.ieee.org/document/11249569)**. doi: 10.1109/SBR/WRE66973.2025.11249569.
 
 I am particularly interested in:
 
