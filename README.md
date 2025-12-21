@@ -6,7 +6,7 @@
 
 #  About Me
 
-I am an Electrical Engineering student (graduating in 2025) with a strong focus on **Control Systems, Automation and Robotics**. My academic and technical experience is centered on **Modeling, Simulation and Control of a Quadruped Robot** using **MATLAB/Simulink and Simscape Multibody**. IEEE article: (https://ieeexplore.ieee.org/document/11249569). Doi: 10.1109/SBR/WRE66973.2025.11249569.
+I am an Electrical Engineering student (graduating in 2025) with a strong focus on **Control Systems, Automation and Robotics**. My academic and technical experience is centered on **Modeling, Simulation and Control of a Quadruped Robot** using  <img src="https://skillicons.dev/icons?i=matlab" /> **MATLAB/Simulink and Simscape Multibody**. IEEE article: (https://ieeexplore.ieee.org/document/11249569). Doi: 10.1109/SBR/WRE66973.2025.11249569.
 
 I am particularly interested in:
 
@@ -15,13 +15,14 @@ I am particularly interested in:
 * Automation and real-world engineering applications
 * Modeling, simulation and validation of dynamic systems
 
+
 ---
 
-## Main Project – Quadruped Robot Simulation
+### Main Project – Quadruped Robot Simulation
 
 This repository presents my **Undergraduate Capstone Project (TCC)**, which focuses on the **Modeling, Simulation and Control of a Quadruped Robot** inspired by sprawling-type legged robots.
 
-### Project Highlights
+#### Project Highlights
 
 * Full multibody model developed in **Simscape Multibody**
 * Robot geometry imported from **SolidWorks**
@@ -36,7 +37,7 @@ The emphasis of this project is **not mechanical design**, but rather:
 
 ---
 
-#### Technical Stack
+##### Technical Stack
 
 * **MATLAB / Simulink**
 * **Simscape Multibody**
@@ -47,7 +48,7 @@ The emphasis of this project is **not mechanical design**, but rather:
 
 ---
 
-##### Repository Structure
+###### Repository Structure
 
 ```text
 quadruped-robot/
@@ -62,7 +63,7 @@ quadruped-robot/
 
 ---
 
-## 🎥 Demonstration
+###### 🎥 Demonstration
 
 **
 
@@ -87,8 +88,8 @@ Key references used in this work include academic papers and classical robotics 
 
 ###### Contact
 
-* **LinkedIn:** *(https://www.linkedin.com/in/bernardoseabra19/)*
-* **Email:** *(mailto:bernardo.seabra@ufv.br)*
+* <img src="https://skillicons.dev/icons?i=linkedin" />**LinkedIn:** *(https://www.linkedin.com/in/bernardoseabra19/)*
+* <img src="https://skillicons.dev/icons?i=gmail" /> **Email:** *(mailto:bernardo.seabra@ufv.br)*
 
 ---
 <img src="https://github.com/bernardocseabra/Quadruped-Robot-Modeling-Control/blob/main/4.jpg" alt="Physical Quaruped Robot">
