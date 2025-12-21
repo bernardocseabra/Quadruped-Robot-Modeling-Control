@@ -89,7 +89,7 @@ Key references used in this work include academic papers and classical robotics 
 
 ###### Contact
 
-* <img src="https://skillicons.dev/icons?i=linkedin" />**LinkedIn:** *(https://www.linkedin.com/in/bernardoseabra19/)*
+[* <img src="https://skillicons.dev/icons?i=linkedin" />](https://www.linkedin.com/in/bernardoseabra19/)
 * <img src="https://skillicons.dev/icons?i=gmail" /> **Email:** *(mailto:bernardo.seabra@ufv.br)*
 
 ---
