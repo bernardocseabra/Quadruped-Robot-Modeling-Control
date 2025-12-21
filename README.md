@@ -89,8 +89,8 @@ Key references used in this work include academic papers and classical robotics 
 
 ###### Contact
 
-[* <img src="https://skillicons.dev/icons?i=linkedin" />](https://www.linkedin.com/in/bernardoseabra19/)
-* <img src="https://skillicons.dev/icons?i=gmail" /> **Email:** *(mailto:bernardo.seabra@ufv.br)*
+[<img src="https://skillicons.dev/icons?i=linkedin" />](https://www.linkedin.com/in/bernardoseabra19/)
+[<img src="https://skillicons.dev/icons?i=gmail" />](mailto:bernardo.seabra@ufv.br)
 
 ---
 <img src="https://github.com/bernardocseabra/Quadruped-Robot-Modeling-Control/blob/main/4.jpg" alt="Physical Quaruped Robot">
