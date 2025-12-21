@@ -92,8 +92,8 @@ Key references used in this work include academic papers and classical robotics 
 [<img src="https://skillicons.dev/icons?i=linkedin" />](https://www.linkedin.com/in/bernardoseabra19/)
 [<img src="https://skillicons.dev/icons?i=gmail" />](mailto:bernardo.seabra@ufv.br)
 
----
-<img src="https://github.com/bernardocseabra/Quadruped-Robot-Modeling-Control/blob/main/Robot.jpg" alt="Physical Quadruped Robot">
 
+<img src="https://github.com/bernardocseabra/Quadruped-Robot-Modeling-Control/blob/main/Robot.jpg" alt="Physical Quadruped Robot">
+---
 
 > This repository is intended to demonstrate practical engineering skills in control, automation and robotics, bridging academic knowledge with real-world system modeling.
