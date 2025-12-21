@@ -54,10 +54,9 @@ quadruped-robot/
 │
 ├── models/            # Simscape Multibody models
 ├── kinematics/        # Forward and inverse kinematics
-├── control/           # Control algorithms (PID)
+├── control/           # Control algorithms
 ├── trajectories/      # Gait and trajectory generation
 ├── simulations/       # Simulation scenarios
-├── app/               # Analysis and visualization App (future)
 └── docs/              # Figures, diagrams and documentation
 ```
 
