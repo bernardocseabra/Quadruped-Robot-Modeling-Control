@@ -95,4 +95,5 @@ Key references used in this work include academic papers and classical robotics 
 ---
 <img src="https://github.com/bernardocseabra/Quadruped-Robot-Modeling-Control/blob/main/Robot.jpg" alt="Physical Quadruped Robot">
 
+
 > This repository is intended to demonstrate practical engineering skills in control, automation and robotics, bridging academic knowledge with real-world system modeling.
