@@ -91,5 +91,6 @@ Key references used in this work include academic papers and classical robotics 
 * **Email:** *(mailto:bernardo.seabra@ufv.br)*
 
 ---
+<img src="https://github.com/bernardocseabra/bernardocseabra/blob/main/4.png" alt="Banner of a developer sitting in front of a desk">
 
 > This repository is intended to demonstrate practical engineering skills in control, automation and robotics, bridging academic knowledge with real-world system modeling.
