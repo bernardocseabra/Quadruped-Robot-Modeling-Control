@@ -34,7 +34,6 @@ This repository presents my **Undergraduate Capstone Project (TCC)**, which focu
 The emphasis of this project is **not mechanical design**, but rather:
 
 > **Dynamic Modeling, Control strategies and Simulation analysis**
-
 <img src="https://github.com/bernardocseabra/Quadruped-Robot-Modeling-Control/blob/main/LateralSimulationExample.gif" alt="Simulation">
 ---
 
@@ -93,7 +92,9 @@ Key references used in this work include academic papers and classical robotics 
 [<img src="https://skillicons.dev/icons?i=gmail" />](mailto:bernardo.seabra@ufv.br)
 
 
-<img src="https://github.com/bernardocseabra/Quadruped-Robot-Modeling-Control/blob/main/Robot.jpg" alt="Physical Quadruped Robot">
+<img src="https://raw.githubusercontent.com/bernardocseabra/Quadruped-Robot-Modeling-Control/main/Robot.jpg" alt="Physical Quadruped Robot">
+
+
 ---
 
 > This repository is intended to demonstrate practical engineering skills in control, automation and robotics, bridging academic knowledge with real-world system modeling.
